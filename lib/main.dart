@@ -8,7 +8,7 @@ void main() {
         appBar: AppBar(
           backgroundColor: Colors.blue,
           title: const Text(
-            "saro X",
+            "Eval X",
             style: TextStyle(
               fontWeight: FontWeight.bold,
               color: Colors.white,
