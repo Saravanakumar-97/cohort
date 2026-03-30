@@ -12,19 +12,16 @@
 .swiftpm/
 migrate_working_dir/
 
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
+# IntelliJ- `[x]` **Phase 1: Security Cleanup (.gitignore)**
+    - `[x]` Update `.gitignore` to protect sensitive config files
+- `[x]` **Phase 2: Remote Configuration**
+    - `[x]` Set `origin` to `https://github.com/Saravanakumar-97/cohort.git`
+- `[x]` **Phase 3: Stage & Commit**
+    - `[x]` Stage all relevant source files
+    - `[x]` Commit stabilized features (REST migration, Profile, Quiz Variety)
+- `[x]` **Phase 4: Final Push**
+    - `[x]` Push the `saro` branch to the new repository
+- `[x]` **Phase 5: Walkthrough**
 **/ios/Flutter/.last_build_id
 .dart_tool/
 .flutter-plugins-dependencies
@@ -43,3 +40,10 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase / Secrets
+android/app/google-services.json
+firebase.json
+.vscode/
+.flutter-plugins
+.flutter-plugins-dependencies
